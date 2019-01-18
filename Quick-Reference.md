@@ -14,9 +14,11 @@ source devel/setup.bash                    # This should be done every time a ne
 
 catkin_create_pkg my_code rospy            # Create a package 
 
-export ROS_HOSTNAME=localhost              # Network configuration before running anything. #Do the following 2 lines in .bashrc so that it runs every time
+export ROS_HOSTNAME=localhost              # Network configuration before running anything. #Do these 2 lines in .bashrc so that it runs every time
 
 export ROS_MASTER_URI=http://localhost:11311 # More Network configuration
 
-roscore
+roscore                                      # This is the core service required to connect the nodes etc 
+
+rosrun rospy_tutorials talker                # Start a node
 
