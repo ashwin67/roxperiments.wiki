@@ -22,3 +22,6 @@ roscore                                      # This is the core service required
 
 rosrun rospy_tutorials talker                # Start a node
 
+rosrun rospy_tutorials listener              # Start a node
+
+rqt_graph
