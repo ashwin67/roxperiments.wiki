@@ -55,3 +55,5 @@ rostopic type counter                        # Print out topic type
 rostopic find std_msgs/Int32                 # Find out which topics are printing out a certain message type etc
 
 rostopic pub counter std_msgs/Int32 12345    # Publish a number to a topic
+
+rosmsg show Complex                          # Show a certain msg's properties
