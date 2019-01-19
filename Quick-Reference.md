@@ -35,3 +35,22 @@ rqt_graph                                    # show the ros graph
 roslaunch PACKAGE LAUNCH_FILE                # launch a ros package based on a .launch file. Example Command:
 
 roslaunch rospy_tutorials talker_listener.launch
+
+chmod u+x src/basics/src/topic_publisher.py  # Make file runnable
+
+rosrun basics topic_publisher.py             # Run a python node
+
+rostopic list                                # List out all the available topics
+
+rostopic echo counter                        # Print out a topic on the screen
+
+rostopic echo -n 5 counter                   # Print out only 5 items of a topic on the screen
+
+rostopic hz counter                          # Print out frequence of a topic
+
+rostopic info counter                        # Print out topic type, its publishers and subscribers
+
+rostopic type counter                        # Print out topic type
+
+rostopic find std_msgs/Int32                 # Find out which topics are printing out a certain message type etc
+
