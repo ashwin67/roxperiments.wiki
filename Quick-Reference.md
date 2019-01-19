@@ -32,4 +32,6 @@ rqt_graph                                    # show the ros graph
 
 ./talker __name:=talker1                     # Launch a node as an instance with different name. Ex: when we also need this: ./talker __name:=talker2
 
-roslaunch PACKAGE LAUNCH_FILE                # launch a ros package based on a .launch file
+roslaunch PACKAGE LAUNCH_FILE                # launch a ros package based on a .launch file. Example Command:
+
+roslaunch rospy_tutorials talker_listener.launch
