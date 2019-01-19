@@ -25,3 +25,9 @@ rosrun rospy_tutorials talker                # Start a node
 rosrun rospy_tutorials listener              # Start a node
 
 rqt_graph                                    # show the ros graph
+
+./image_view image:=right/image              # Command-line remapping - Ex: When a node on a different namespace is required
+
+./camera __ns:=right                         # Launch a node into a different namespace
+
+./talker __name:=talker1                     # Launch a node as an instance with different name. Ex: when we also need this: ./talker __name:=talker2
