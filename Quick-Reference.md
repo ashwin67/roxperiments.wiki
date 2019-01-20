@@ -61,3 +61,9 @@ rosmsg show Complex                          # Show a certain msg's properties
 rosmsg list                                  # List out all msg types
 
 rosmsg package basics                        # List out all msg types in a package
+
+rossrv show WordCount                        # Show a certain service's properties
+
+rossrv list                                  # List out all services
+
+rossrv package basics                        # List out all services in a package
