@@ -64,6 +64,10 @@ rosmsg package basics                        # List out all msg types in a packa
 
 rossrv show WordCount                        # Show a certain service's properties
 
-rossrv list                                  # List out all services
+rossrv list                                  # List out all service types
 
-rossrv package basics                        # List out all services in a package
+rossrv package basics                        # List out all service types in a package
+
+rosservice list                              # List out all running services
+
+rosservice info wordCount                    # Information about a particular running service
